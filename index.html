@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0b1120">
+
+    <title>DB Learn - Belajar Database</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span>DB</span> Learn
+        </a>
+
+        <button class="menu-btn" id="menuBtn"
+                aria-label="Buka menu">☰</button>
+
+        <nav id="navMenu">
+            <a href="#home">Beranda</a>
+            <a href="#materi">Materi</a>
+            <a href="#tentang">Tentang</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="label">PLATFORM PEMBELAJARAN RPL</span>
+
+            <h1>
+                Belajar Database
+                <span>Lebih Mudah.</span>
+            </h1>
+
+            <p>
+                Pelajari dasar-dasar database, mengenal DBMS,
+                memahami SQL, dan mempelajari pengelolaan data
+                dengan cara yang sederhana.
+            </p>
+
+            <a href="#materi" class="btn">
+                Mulai Belajar →
+            </a>
+        </div>
+
+        <div class="hero-card">
+            <div class="database-icon">▤</div>
+            <h3>DATABASE SYSTEM</h3>
+            <p>Manage Your Data</p>
+        </div>
+
+    </section>
+
+    <!-- MATERI SECTION -->
+    <section class="materi-section" id="materi">
+
+        <div class="section-title">
+            <span class="label">PEMBELAJARAN</span>
+            <h2>Materi Database</h2>
+            <p>Pilih materi yang ingin kamu pelajari.</p>
+        </div>
+
+        <div class="materi-container" id="materiContainer">
+            <!-- Materi dibuat oleh JavaScript -->
+        </div>
+
+        <div class="detail-materi" id="detailMateri" hidden>
+            <button class="close-btn" id="closeBtn">✕ Tutup</button>
+
+            <span class="label">MATERI PEMBELAJARAN</span>
+            <h2 id="judulDetail"></h2>
+            <div id="isiDetail"></div>
+        </div>
+
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+        <span class="label">TENTANG WEBSITE</span>
+
+        <h2>Apa Itu DB Learn?</h2>
+
+        <p>
+            DB Learn merupakan website pembelajaran yang dibuat
+            untuk membantu siswa memahami materi Database.
+            Website ini dirancang sebagai media belajar yang
+            sederhana, interaktif, dan mudah digunakan.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3><span>DB</span> Learn</h3>
+
+        <p>Media Pembelajaran Database | Kelas XI RPL</p>
+
+        <p>© <span id="tahun"></span> DB Learn</p>
+    </footer>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
